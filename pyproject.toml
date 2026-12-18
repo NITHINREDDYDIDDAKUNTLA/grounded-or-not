@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grounded-or-not"
+version = "0.1.0"
+description = "A small, explainable checker for answer claims against a reference document"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+grounded-or-not = "grounded_or_not.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["grounded_or_not*"]
